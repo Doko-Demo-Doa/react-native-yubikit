@@ -6,6 +6,7 @@ autoInstallPeers: true
 strictPeerDependencies: false
 
 allowBuilds:
+  '@parcel/watcher': set this to true or false
   lefthook: true
 
 patchedDependencies:
@@ -32,8 +33,13 @@ overrides:
   node-forge: ^1.4.1
   source-map-js: ^1.2.2
   compression: ^1.8.2
-  glob@^13.0.0: ^14.0.2
-  minimatch@^10.0.0: ^11.0.1
+  glob@^13.0.0: ^14.0.6
+  minimatch@^10.0.0: ^11.0.8
+  minimatch@^11.0.0: ^11.0.8
+  cross-spawn@^7.0.0: ^7.1.1
+  terser@^5.0.0: ^5.51.3
+  ws@^7.0.0: ^7.5.14
+  css-what: ^8.1.0
 
 auditConfig:
   ignoreGhsas:
