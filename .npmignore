@@ -45,6 +45,9 @@ android/gradlew.bat
 android/local.properties
 ios/build/
 ios/Pods/
+.build/
+.swiftpm/
+Package.resolved
 cpp/build/
 *.xcuserstate
 *.xcworkspace/xcuserdata/

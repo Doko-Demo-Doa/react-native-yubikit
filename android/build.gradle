@@ -49,7 +49,7 @@ android {
 dependencies {
   implementation "com.facebook.react:react-android"
 
-  def yubikitVersion = "3.1.0"
+  def yubikitVersion = "3.3.0"
   implementation "com.yubico.yubikit:android:${yubikitVersion}"
   implementation "com.yubico.yubikit:core:${yubikitVersion}"
   implementation "com.yubico.yubikit:fido:${yubikitVersion}"

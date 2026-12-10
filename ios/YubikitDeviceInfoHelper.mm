@@ -1,5 +1,9 @@
 #import "YubikitDeviceInfoHelper.h"
+#if __has_include(<YubiKit/YubiKit.h>)
 #import <YubiKit/YubiKit.h>
+#else
+#import "YubiKit.h"
+#endif
 
 @implementation YubikitDeviceInfoHelper
 
